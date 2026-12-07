@@ -13,8 +13,18 @@ This page brings together my articles and research on economic growth, digital t
 ## Articles
 
 ::: {.publication-item}
+### From workarounds to innovation: Can AI help Latin America build its own development path?
+**Authors:** Harry Aquije Ballon  
+**Published by:** Real World Data Science  
+**Year:** 2026  
+
+[Read article](https://realworlddatascience.net/foundation-frontiers/posts/2026/12/04/ai_innovation_latin_america.html#ref-georgescu2026){target="_blank"}
+:::
+
+::: {.publication-item}
 ### The space economy's first big telecoms test is NTN
 **Authors:** Harry Aquije Ballon  
+**Published by:** GSMA Intelligence  
 **Year:** 2026  
 
 [Read article](https://www.gsmaintelligence.com/blogs/the-space-economys-first-big-telecoms-test-is-ntn){target="_blank"}
@@ -23,6 +33,7 @@ This page brings together my articles and research on economic growth, digital t
 ::: {.publication-item}
 ### Are we seeing another dot-com moment? What the AI investment cycle means for telecom
 **Authors:** Harry Aquije Ballon, Luis Ortiz Chavez  
+**Published by:** GSMA Intelligence  
 **Year:** 2026  
 
 [Read article](https://www.gsmaintelligence.com/blogs/are-we-seeing-another-dot-com-moment-what-the-ai-investment-cycle-means-for-telecom){target="_blank"}

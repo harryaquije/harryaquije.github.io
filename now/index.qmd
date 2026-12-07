@@ -6,7 +6,7 @@ format:
     css: ../talks/talks.css
 ---
 
-_As of June 8, 2026_
+_As of December 6, 2026_
 
 I'm spending my time mostly on:
 
@@ -21,6 +21,6 @@ I'm spending my time mostly on:
   - _Introduction to Conversational and Generative AI_, City, University of London (June 2024)
   - _Introduction to Machine Learning with Python_, Goldsmiths, University of London (June 2022)
 - 📚 Current reading list:
-  - 🚀 _Beyond Earth: Our Path to a New Home in the Planets_
-  - 🤖 _Generative AI with LangChain_
-  - 📈 _The AI Economy_
+  - 🚀 _A City on Mars_
+  - 🤖 _AI Morality_
+  - 📈 _1873_

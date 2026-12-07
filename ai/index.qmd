@@ -35,7 +35,7 @@ The AI Radar is a self-running research system that tracks AI developments that 
 
 Every morning, two Claude Code skills scan public sources and save the most useful findings as structured library entries. The daily reports work like a newsletter tailored to specific research preferences, and the library keeps the selected work as a growing source of knowledge.
 
-Running daily since July 2026, with 130+ structured entries and 30+ daily reports in the public repository.
+Running daily since July 2026, with 300+ structured entries and 100+ daily reports in the public repository.
 :::
 
 ::: {.proof-grid}
