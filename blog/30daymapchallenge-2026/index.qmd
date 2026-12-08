@@ -1,0 +1,54 @@
+---
+title: "Five maps for the 2026 #30DayMapChallenge"
+date: 2026-12-07
+author: Harry Aquije Ballon
+categories: ["geocomputation", "Peru", "R"]
+description: "Four maps of Peru and one imagined city on Titan, drawn in R for the November map challenge."
+image: arequipa-relief.webp
+lightbox: true
+listing: false
+---
+
+I joined the #30DayMapChallenge on 24 November 2026. I started with a map of fibre broadband connections in Peru. A day later, I was drawing a human settlement on Titan. The next map took me back to Peru and reminded me of my earlier work in fisheries. That was the appeal of joining a challenge with a different mapping prompt each day. I made five maps in R, and the last one took me back to something I heard as a child in Arequipa.
+
+## Day 24 · Beyond the shoreline
+
+For the *Network* prompt, I started at the Pacific coast. All four submarine cable systems on my map come ashore at Lurín, south of Lima. Two also reach other Peruvian towns in the north and south. Inland, I wanted to see how common a fixed-fibre connection was in different parts of Peru.
+
+I used OSIPTEL’s December 2024 fixed-fibre figures and INEI’s population estimates to compare departments. Lima had about 13 connections per 100 residents, while Loreto had fewer than three. Those figures count subscriptions. A family can share one connection, and a business can hold one too. [Data and R code for the network map](https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/24-network)
+
+![Where submarine cables reach Peru and how fixed-fibre subscriptions vary across its departments.](peru-fibre.webp){fig-alt="Map of Peru with selected cable landings at Máncora, Lurín and Ilo. Department shading shows fixed-fibre connections per 100 residents."}
+
+## Day 25 · A city not yet built
+
+“Is this a map?” was a good excuse to start with a painting. My friend José Meneses painted it. I imagined the landscape as a settlement on Titan, Saturn’s largest moon. I picked out eight places, including a methane sea, a shuttle port and a community habitat. Then I drew a route someone living there might need. You can follow a shipment from the storage modules to the processing works and on to the habitat entrance.
+
+The place names, the routes and even the life in the methane sea came from my imagination. I like to think there might be something living in that sea.
+
+![A City Not Yet Built. Artwork by José Meneses, interpretation by Harry Aquije Ballon.](titan-settlement.webp){fig-alt="Painting interpreted as a settlement on Titan, with eight numbered landmarks and separate symbols for moving supplies and surveying the settlement from the air."}
+
+## Day 26 · Where Peru’s catch comes ashore
+
+For *Water*, I drew on my work in Peruvian fisheries. Which port handles the most fish? In 2025, Paita led Peru’s marine artisanal landings with about 450,000 tonnes. Giant squid, known in Peru as *pota*, accounted for about 95% of that weight. Farther south, Chimbote landed nearly one million tonnes of anchoveta for fishmeal, more than any other port.
+
+I mapped the two fisheries side by side at 48 coastal localities using figures from Peru’s Ministry of Production. At each port, you can compare the two fisheries. You can also follow one fishery along the coast to see where the most fish come ashore. [Data and R code for the fisheries map](https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/26-water)
+
+![Two fisheries along Peru’s Pacific coast in 2025.](peru-fisheries.webp){fig-alt="Coastal map with teal semicircles for marine artisanal landings and orange semicircles for anchoveta landed for fishmeal. The largest teal symbol is at Paita and the largest orange one is at Chimbote."}
+
+## Day 27 · Arequipa, looking up and looking down
+
+In my home region of Arequipa, you can look up at El Misti from the Plaza de Armas or down into Colca Canyon from Cruz del Cóndor. For *New tool*, I tried the `tanaka` package in R. I shaded the contour lines to make the shape of El Misti’s crater and the steep walls of Colca Canyon easier to see.
+
+From the plaza to El Misti’s summit, the land rises about 3,500 metres over a horizontal distance of 17.6 kilometres. At Cruz del Cóndor, the river lies about 1,140 metres below the lookout, just one kilometre away horizontally. [Data and R code for the relief maps](https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/27-new-tool)
+
+![El Misti and Colca Canyon at the same scale, with the two elevation profiles below.](arequipa-relief.webp){fig-alt="Paired shaded contour maps and profiles show a long ascent from central Arequipa to El Misti and a much shorter, steeper descent from Cruz del Cóndor to the Río Colca."}
+
+## Day 29 · The ozone above Arequipa
+
+Growing up in Arequipa, I heard people say there was a hole in the ozone layer above our city. The *Raster* prompt gave me a way to look at that question. I took NASA satellite measurements for May 1992 and May 2026 and put both months on the same grid. Each cell shows the total amount of ozone in the column of air overhead.
+
+Start over the Pacific and follow the dashed line east. In both months, ozone was lower over Arequipa than over the ocean. Keep going and the lowest reading along the line comes farther east, over the Altiplano, before values rise again in the eastern lowlands. In both snapshots the difference between the selected ocean and plateau cells was about 16 Dobson units. What I remembered as a story about one city turned out to be a pattern I could follow across the Andes. [Satellite data and R code for the ozone maps](https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/29-raster)
+
+![Total column ozone across the central Andes in May 1992 and May 2026.](arequipa-ozone.webp){fig-alt="Two maps and a west-to-east profile show ozone decreasing from the Pacific towards the Altiplano and rising again east of the plateau in both months."}
+
+I shared all five contributions on [LinkedIn](https://uk.linkedin.com/in/harryaquijeballon). To explore the four Peru projects or run the maps in R, visit [my challenge repository on GitHub](https://github.com/harryaquijeballon/30daymapchallenge-2026).
