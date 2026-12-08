@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Harry Aquije Ballon">
+<meta name="dcterms.date" content="2026-12-07">
+<meta name="description" content="Four maps of Peru and one imagined city on Titan, drawn in R for the November map challenge.">
+
+<title>Five maps for the 2026 #30DayMapChallenge – Harry Aquije Ballon</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-5736412f33eb00c577a095e7da43332b.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../../site_libs/quarto-contrib/glightbox/glightbox.min.js"></script>
+<link href="../../site_libs/quarto-contrib/glightbox/glightbox.min.css" rel="stylesheet">
+<link href="../../site_libs/quarto-contrib/glightbox/lightbox.css" rel="stylesheet">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+</head>
+
+<body class="nav-fixed fullcontent quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a class="navbar-brand" href="../../index.html">
+    <span class="navbar-title">Harry Aquije Ballon</span>
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Search"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../ai/index.html"> <i class="bi bi-cpu" role="img">
+</i> 
+<span class="menu-text">AI Work</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../talks/index.html"> <i class="bi bi-megaphone" role="img">
+</i> 
+<span class="menu-text">Talks</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../blog/index.html"> 
+<span class="menu-text">Blog</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../publications/index.html"> 
+<span class="menu-text">Publications</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../now/index.html"> 
+<span class="menu-text">Now</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    
+<!-- main -->
+<main class="content page-columns page-full" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-body">
+      <h1 class="title">Five maps for the 2026 #30DayMapChallenge</h1>
+            <div class="quarto-categories">
+                  <div class="quarto-category">geocomputation</div>
+                  <div class="quarto-category">Peru</div>
+                  <div class="quarto-category">R</div>
+              </div>
+    </div>
+  </div>
+
+  <div class="quarto-title-meta">
+          <div>
+        <div class="quarto-title-meta-heading">Authors</div>
+        <div class="quarto-title-meta-contents">
+                      <p>Harry Aquije Ballon</p>
+                  </div>
+      </div>
+        
+          <div>
+        <div class="quarto-title-meta-heading">Event Date</div>
+        <div class="quarto-title-meta-contents">
+          <p class="date">2026-12-07</p>
+        </div>
+      </div>
+      </div>
+</header>
+
+
+<p>I joined the #30DayMapChallenge on 24 November 2026. I started with a map of fibre broadband connections in Peru. A day later, I was drawing a human settlement on Titan. The next map took me back to Peru and reminded me of my earlier work in fisheries. That was the appeal of joining a challenge with a different mapping prompt each day. I made five maps in R, and the last one took me back to something I heard as a child in Arequipa.</p>
+<section id="day-24-beyond-the-shoreline" class="level2">
+<h2 class="anchored" data-anchor-id="day-24-beyond-the-shoreline">Day 24 · Beyond the shoreline</h2>
+<p>For the <em>Network</em> prompt, I started at the Pacific coast. All four submarine cable systems on my map come ashore at Lurín, south of Lima. Two also reach other Peruvian towns in the north and south. Inland, I wanted to see how common a fixed-fibre connection was in different parts of Peru.</p>
+<p>I used OSIPTEL’s December 2024 fixed-fibre figures and INEI’s population estimates to compare departments. Lima had about 13 connections per 100 residents, while Loreto had fewer than three. Those figures count subscriptions. A family can share one connection, and a business can hold one too. <a href="https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/24-network">Data and R code for the network map</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="peru-fibre.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-1" title="Where submarine cables reach Peru and how fixed-fibre subscriptions vary across its departments."><img src="peru-fibre.webp" class="img-fluid figure-img" alt="Map of Peru with selected cable landings at Máncora, Lurín and Ilo. Department shading shows fixed-fibre connections per 100 residents."></a></p>
+<figcaption>Where submarine cables reach Peru and how fixed-fibre subscriptions vary across its departments.</figcaption>
+</figure>
+</div>
+</section>
+<section id="day-25-a-city-not-yet-built" class="level2">
+<h2 class="anchored" data-anchor-id="day-25-a-city-not-yet-built">Day 25 · A city not yet built</h2>
+<p>“Is this a map?” was a good excuse to start with a painting. My friend José Meneses painted it. I imagined the landscape as a settlement on Titan, Saturn’s largest moon. I picked out eight places, including a methane sea, a shuttle port and a community habitat. Then I drew a route someone living there might need. You can follow a shipment from the storage modules to the processing works and on to the habitat entrance.</p>
+<p>The place names, the routes and even the life in the methane sea came from my imagination. I like to think there might be something living in that sea.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="titan-settlement.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-2" title="A City Not Yet Built. Artwork by José Meneses, interpretation by Harry Aquije Ballon."><img src="titan-settlement.webp" class="img-fluid figure-img" alt="Painting interpreted as a settlement on Titan, with eight numbered landmarks and separate symbols for moving supplies and surveying the settlement from the air."></a></p>
+<figcaption>A City Not Yet Built. Artwork by José Meneses, interpretation by Harry Aquije Ballon.</figcaption>
+</figure>
+</div>
+</section>
+<section id="day-26-where-perus-catch-comes-ashore" class="level2">
+<h2 class="anchored" data-anchor-id="day-26-where-perus-catch-comes-ashore">Day 26 · Where Peru’s catch comes ashore</h2>
+<p>For <em>Water</em>, I drew on my work in Peruvian fisheries. Which port handles the most fish? In 2025, Paita led Peru’s marine artisanal landings with about 450,000 tonnes. Giant squid, known in Peru as <em>pota</em>, accounted for about 95% of that weight. Farther south, Chimbote landed nearly one million tonnes of anchoveta for fishmeal, more than any other port.</p>
+<p>I mapped the two fisheries side by side at 48 coastal localities using figures from Peru’s Ministry of Production. At each port, you can compare the two fisheries. You can also follow one fishery along the coast to see where the most fish come ashore. <a href="https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/26-water">Data and R code for the fisheries map</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="peru-fisheries.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-3" title="Two fisheries along Peru’s Pacific coast in 2025."><img src="peru-fisheries.webp" class="img-fluid figure-img" alt="Coastal map with teal semicircles for marine artisanal landings and orange semicircles for anchoveta landed for fishmeal. The largest teal symbol is at Paita and the largest orange one is at Chimbote."></a></p>
+<figcaption>Two fisheries along Peru’s Pacific coast in 2025.</figcaption>
+</figure>
+</div>
+</section>
+<section id="day-27-arequipa-looking-up-and-looking-down" class="level2">
+<h2 class="anchored" data-anchor-id="day-27-arequipa-looking-up-and-looking-down">Day 27 · Arequipa, looking up and looking down</h2>
+<p>In my home region of Arequipa, you can look up at El Misti from the Plaza de Armas or down into Colca Canyon from Cruz del Cóndor. For <em>New tool</em>, I tried the <code>tanaka</code> package in R. I shaded the contour lines to make the shape of El Misti’s crater and the steep walls of Colca Canyon easier to see.</p>
+<p>From the plaza to El Misti’s summit, the land rises about 3,500 metres over a horizontal distance of 17.6 kilometres. At Cruz del Cóndor, the river lies about 1,140 metres below the lookout, just one kilometre away horizontally. <a href="https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/27-new-tool">Data and R code for the relief maps</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="arequipa-relief.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-4" title="El Misti and Colca Canyon at the same scale, with the two elevation profiles below."><img src="arequipa-relief.webp" class="img-fluid figure-img" alt="Paired shaded contour maps and profiles show a long ascent from central Arequipa to El Misti and a much shorter, steeper descent from Cruz del Cóndor to the Río Colca."></a></p>
+<figcaption>El Misti and Colca Canyon at the same scale, with the two elevation profiles below.</figcaption>
+</figure>
+</div>
+</section>
+<section id="day-29-the-ozone-above-arequipa" class="level2">
+<h2 class="anchored" data-anchor-id="day-29-the-ozone-above-arequipa">Day 29 · The ozone above Arequipa</h2>
+<p>Growing up in Arequipa, I heard people say there was a hole in the ozone layer above our city. The <em>Raster</em> prompt gave me a way to look at that question. I took NASA satellite measurements for May 1992 and May 2026 and put both months on the same grid. Each cell shows the total amount of ozone in the column of air overhead.</p>
+<p>Start over the Pacific and follow the dashed line east. In both months, ozone was lower over Arequipa than over the ocean. Keep going and the lowest reading along the line comes farther east, over the Altiplano, before values rise again in the eastern lowlands. In both snapshots the difference between the selected ocean and plateau cells was about 16 Dobson units. What I remembered as a story about one city turned out to be a pattern I could follow across the Andes. <a href="https://github.com/harryaquijeballon/30daymapchallenge-2026/tree/main/29-raster">Satellite data and R code for the ozone maps</a></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><a href="arequipa-ozone.webp" class="lightbox" data-gallery="quarto-lightbox-gallery-5" title="Total column ozone across the central Andes in May 1992 and May 2026."><img src="arequipa-ozone.webp" class="img-fluid figure-img" alt="Two maps and a west-to-east profile show ozone decreasing from the Pacific towards the Altiplano and rising again east of the plateau in both months."></a></p>
+<figcaption>Total column ozone across the central Andes in May 1992 and May 2026.</figcaption>
+</figure>
+</div>
+<p>I shared all five contributions on <a href="https://uk.linkedin.com/in/harryaquijeballon">LinkedIn</a>. To explore the four Peru projects or run the maps in R, visit <a href="https://github.com/harryaquijeballon/30daymapchallenge-2026">my challenge repository on GitHub</a>.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp("https:\/\/harryaquijeballon\.com");
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<script>var lightboxQuarto = GLightbox({"closeEffect":"zoom","descPosition":"bottom","loop":false,"openEffect":"zoom","selector":".lightbox"});
+(function() {
+  let previousOnload = window.onload;
+  window.onload = () => {
+    if (previousOnload) {
+      previousOnload();
+    }
+    lightboxQuarto.on('slide_before_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      const href = trigger.getAttribute('href');
+      if (href !== null) {
+        const imgEl = window.document.querySelector(`a[href="${href}"] img`);
+        if (imgEl !== null) {
+          const srcAttr = imgEl.getAttribute("src");
+          if (srcAttr && srcAttr.startsWith("data:")) {
+            slideConfig.href = srcAttr;
+          }
+        }
+      } 
+    });
+  
+    lightboxQuarto.on('slide_after_load', (data) => {
+      const { slideIndex, slideNode, slideConfig, player, trigger } = data;
+      if (window.Quarto?.typesetMath) {
+        window.Quarto.typesetMath(slideNode);
+      }
+    });
+  
+  };
+  
+})();
+          </script>
+
+
+
+
+</body></html>

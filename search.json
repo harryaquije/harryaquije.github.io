@@ -46,7 +46,7 @@
     "href": "blog/index.html",
     "title": "\nBlog\n",
     "section": "",
-    "text": "¿Qué tan verde es tu ciudad? – Parte 2\n\n\n\nurban policy\n\ngreen\n\nsutainability\n\nData Science\n\n\n\n\n\n\n2026-02-15\n\n\n \n\n\n\n\n\n\n\nWhat Does Green Access Look Like in Your City? - Part 2\n\n\n\ngeocomputation\n\nurban-policy\n\ngreen\n\nsustainability\n\nR\n\n\n\n\n\n\n2025-12-17\n\n\n \n\n\n\n\n\n\n\nWhat Does Green Access Look Like in Your City?\n\n\n\ngeocomputation\n\nurban-policy\n\ngreen\n\nsustainability\n\nR\n\n\n\n\n\n\n2025-10-28\n\n\n \n\n\n\n\n\n\n\nDecisions and the future of AI\n\n\n\nartificial intelligence\n\ntechnology\n\nchoices\n\n\n\n\n\n\n2025-09-21\n\n\n \n\n\n\n\n\nNo matching items"
+    "text": "Five maps for the 2026 #30DayMapChallenge\n\n\n\ngeocomputation\n\nPeru\n\nR\n\n\n\n\n\n\n2026-12-07\n\n\n\n\n\n\n\n¿Qué tan verde es tu ciudad? – Parte 2\n\n\n\nurban policy\n\ngreen\n\nsutainability\n\nData Science\n\n\n\n\n\n\n2026-02-15\n\n\n \n\n\n\n\n\n\n\nWhat Does Green Access Look Like in Your City? - Part 2\n\n\n\ngeocomputation\n\nurban-policy\n\ngreen\n\nsustainability\n\nR\n\n\n\n\n\n\n2025-12-17\n\n\n \n\n\n\n\n\n\n\nWhat Does Green Access Look Like in Your City?\n\n\n\ngeocomputation\n\nurban-policy\n\ngreen\n\nsustainability\n\nR\n\n\n\n\n\n\n2025-10-28\n\n\n \n\n\n\n\n\n\n\nDecisions and the future of AI\n\n\n\nartificial intelligence\n\ntechnology\n\nchoices\n\n\n\n\n\n\n2025-09-21\n\n\n \n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "blog/green_2/index.html#another-tale-of-two-cities-when-green-isnt-for-people-seville-and-arequipa",
@@ -173,6 +173,48 @@
     "title": "Harry Does AI",
     "section": "",
     "text": "For AI developments that matter to economists, social scientists, and policy researchers.\nOpen skill\n\n\n\nFor methods and practices used to build reliable AI systems, research agents, and policy products.\nOpen skill"
+  },
+  {
+    "objectID": "blog/30daymapchallenge-2026/index.html",
+    "href": "blog/30daymapchallenge-2026/index.html",
+    "title": "Five maps for the 2026 #30DayMapChallenge",
+    "section": "",
+    "text": "I joined the #30DayMapChallenge on 24 November 2026. I started with a map of fibre broadband connections in Peru. A day later, I was drawing a human settlement on Titan. The next map took me back to Peru and reminded me of my earlier work in fisheries. That was the appeal of joining a challenge with a different mapping prompt each day. I made five maps in R, and the last one took me back to something I heard as a child in Arequipa."
+  },
+  {
+    "objectID": "blog/30daymapchallenge-2026/index.html#day-24-beyond-the-shoreline",
+    "href": "blog/30daymapchallenge-2026/index.html#day-24-beyond-the-shoreline",
+    "title": "Five maps for the 2026 #30DayMapChallenge",
+    "section": "Day 24 · Beyond the shoreline",
+    "text": "Day 24 · Beyond the shoreline\nFor the Network prompt, I started at the Pacific coast. All four submarine cable systems on my map come ashore at Lurín, south of Lima. Two also reach other Peruvian towns in the north and south. Inland, I wanted to see how common a fixed-fibre connection was in different parts of Peru.\nI used OSIPTEL’s December 2024 fixed-fibre figures and INEI’s population estimates to compare departments. Lima had about 13 connections per 100 residents, while Loreto had fewer than three. Those figures count subscriptions. A family can share one connection, and a business can hold one too. Data and R code for the network map\n\n\n\nWhere submarine cables reach Peru and how fixed-fibre subscriptions vary across its departments."
+  },
+  {
+    "objectID": "blog/30daymapchallenge-2026/index.html#day-25-a-city-not-yet-built",
+    "href": "blog/30daymapchallenge-2026/index.html#day-25-a-city-not-yet-built",
+    "title": "Five maps for the 2026 #30DayMapChallenge",
+    "section": "Day 25 · A city not yet built",
+    "text": "Day 25 · A city not yet built\n“Is this a map?” was a good excuse to start with a painting. My friend José Meneses painted it. I imagined the landscape as a settlement on Titan, Saturn’s largest moon. I picked out eight places, including a methane sea, a shuttle port and a community habitat. Then I drew a route someone living there might need. You can follow a shipment from the storage modules to the processing works and on to the habitat entrance.\nThe place names, the routes and even the life in the methane sea came from my imagination. I like to think there might be something living in that sea.\n\n\n\nA City Not Yet Built. Artwork by José Meneses, interpretation by Harry Aquije Ballon."
+  },
+  {
+    "objectID": "blog/30daymapchallenge-2026/index.html#day-26-where-perus-catch-comes-ashore",
+    "href": "blog/30daymapchallenge-2026/index.html#day-26-where-perus-catch-comes-ashore",
+    "title": "Five maps for the 2026 #30DayMapChallenge",
+    "section": "Day 26 · Where Peru’s catch comes ashore",
+    "text": "Day 26 · Where Peru’s catch comes ashore\nFor Water, I drew on my work in Peruvian fisheries. Which port handles the most fish? In 2025, Paita led Peru’s marine artisanal landings with about 450,000 tonnes. Giant squid, known in Peru as pota, accounted for about 95% of that weight. Farther south, Chimbote landed nearly one million tonnes of anchoveta for fishmeal, more than any other port.\nI mapped the two fisheries side by side at 48 coastal localities using figures from Peru’s Ministry of Production. At each port, you can compare the two fisheries. You can also follow one fishery along the coast to see where the most fish come ashore. Data and R code for the fisheries map\n\n\n\nTwo fisheries along Peru’s Pacific coast in 2025."
+  },
+  {
+    "objectID": "blog/30daymapchallenge-2026/index.html#day-27-arequipa-looking-up-and-looking-down",
+    "href": "blog/30daymapchallenge-2026/index.html#day-27-arequipa-looking-up-and-looking-down",
+    "title": "Five maps for the 2026 #30DayMapChallenge",
+    "section": "Day 27 · Arequipa, looking up and looking down",
+    "text": "Day 27 · Arequipa, looking up and looking down\nIn my home region of Arequipa, you can look up at El Misti from the Plaza de Armas or down into Colca Canyon from Cruz del Cóndor. For New tool, I tried the tanaka package in R. I shaded the contour lines to make the shape of El Misti’s crater and the steep walls of Colca Canyon easier to see.\nFrom the plaza to El Misti’s summit, the land rises about 3,500 metres over a horizontal distance of 17.6 kilometres. At Cruz del Cóndor, the river lies about 1,140 metres below the lookout, just one kilometre away horizontally. Data and R code for the relief maps\n\n\n\nEl Misti and Colca Canyon at the same scale, with the two elevation profiles below."
+  },
+  {
+    "objectID": "blog/30daymapchallenge-2026/index.html#day-29-the-ozone-above-arequipa",
+    "href": "blog/30daymapchallenge-2026/index.html#day-29-the-ozone-above-arequipa",
+    "title": "Five maps for the 2026 #30DayMapChallenge",
+    "section": "Day 29 · The ozone above Arequipa",
+    "text": "Day 29 · The ozone above Arequipa\nGrowing up in Arequipa, I heard people say there was a hole in the ozone layer above our city. The Raster prompt gave me a way to look at that question. I took NASA satellite measurements for May 1992 and May 2026 and put both months on the same grid. Each cell shows the total amount of ozone in the column of air overhead.\nStart over the Pacific and follow the dashed line east. In both months, ozone was lower over Arequipa than over the ocean. Keep going and the lowest reading along the line comes farther east, over the Altiplano, before values rise again in the eastern lowlands. In both snapshots the difference between the selected ocean and plateau cells was about 16 Dobson units. What I remembered as a story about one city turned out to be a pattern I could follow across the Andes. Satellite data and R code for the ozone maps\n\n\n\nTotal column ozone across the central Andes in May 1992 and May 2026.\n\n\nI shared all five contributions on LinkedIn. To explore the four Peru projects or run the maps in R, visit my challenge repository on GitHub."
   },
   {
     "objectID": "blog/green/index.html#a-tale-of-two-cities",
